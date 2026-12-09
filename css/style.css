@@ -444,4 +444,9 @@ p {
         font-size: 26px;
         white-space: nowrap;
     }
+
+    nav ul li a,
+    .stat-label {
+        color: #6F535E;
+    }
 }
