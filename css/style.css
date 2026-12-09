@@ -403,3 +403,45 @@ p {
     color: #A6959B;
     border-top: 1px solid #EBE3DE;
 }
+
+/* Адаптация главной страницы для узких экранов */
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .card {
+        padding: 24px 16px;
+    }
+
+    nav ul {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px 12px;
+    }
+
+    nav ul li a {
+        display: block;
+        padding: 6px 0;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    .hero-section {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .stats-divider {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px 8px;
+    }
+
+    .stat-number {
+        font-size: 26px;
+        white-space: nowrap;
+    }
+}
